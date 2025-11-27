@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>New Email From Client</title>
+  <style>
+    /* Email-friendly CSS */
+    body { margin:0; padding:0; background:#f5f7fb; font-family:Arial,Helvetica,sans-serif; color:#222; }
+    .wrap { width:100%; padding:18px 12px; background:#f5f7fb; box-sizing:border-box; }
+    .container { max-width:680px; margin:0 auto; background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 6px 22px rgba(16,24,40,.08); }
+    .header { display:flex; gap:12px; align-items:center; padding:18px; border-bottom:1px solid #eef2f7; }
+    .logo { width:140px; max-width:40%; height:auto; display:block; }
+    .title { margin:0; font-size:18px; color:#0f172a; font-weight:700; line-height:1.1; }
+    .subtitle { margin:4px 0 0; font-size:13px; color:#6b7280; }
+    .content { padding:18px; }
+    .meta { background:#f8fbfd; border:1px solid #eef6f8; padding:12px; border-radius:8px; }
+    .meta p { margin:8px 0; font-size:14px; }
+    .label { color:#6b7280; font-weight:700; width:160px; display:inline-block; vertical-align:top; }
+    .val { color:#0f172a; display:inline-block; max-width:460px; word-break:break-word; }
+    .message { margin-top:12px; padding:14px; border-radius:8px; background:#ffffff; border:1px solid #f1f4f6; color:#111827; white-space:pre-wrap; }
+    .info-grid {display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px;}
+    .info-card { flex:1 1 220px; background:#fff; border:1px solid #eef2f7; padding:10px; border-radius:8px; }
+    .info-card h4 { margin:0 0 6px; font-size:13px; color:#6b7280; }
+    .info-card p { margin:0; font-size:14px; color:#0f172a; word-break:break-word; }
+    .cta { margin-top:16px; display:flex; gap:10px; flex-wrap:wrap; }
+    .btn { text-decoration:none; padding:10px 14px; border-radius:8px; font-weight:700; font-size:14px; display:inline-block; }
+    .btn-primary { background:#0ea5a4; color:#fff; }
+    .btn-outline { background:#fff; color:#0f172a; border:1px solid #e6e8ee; }
+    .foot { padding:14px 18px; border-top:1px solid #f0f2f6; font-size:12px; color:#8b93a7; text-align:center; }
+    @media only screen and (max-width:480px) {
+      .header { padding:14px; }
+      .content { padding:14px; }
+      .label { display:block; width:100%; margin-bottom:6px; }
+      .meta p { font-size:14px; }
+      .cta { flex-direction:column; }
+      .btn { width:100%; text-align:center; }
+      .info-grid { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="container" role="article" aria-roledescription="email">
+      <!-- Header -->
+      <div class="header">
+        <img class="logo" src="https://manhafashionbd.com/wp-content/uploads/2025/11/Manha-Logo-Manha-Fashion-BD-Manha-Borkha-House-Manha-Fashion-Manha-Style-1.png" alt="Manha Fashion">
+        <div>
+          <h1 class="title">New Email From Client — [your-name]</h1>
+          <div class="subtitle">You received a new message from the website contact form.</div>
+        </div>
+      </div>
+
+      <!-- Body -->
+      <div class="content">
+        <div class="meta" role="region" aria-label="contact details">
+          <p><span class="label">From:</span>
+             <span class="val">[your-name] &lt;<a href="mailto:[your-email]" style="color:#0ea5a4; text-decoration:none;">[your-email]</a>&gt;</span>
+          </p>
+          <p><span class="label">Phone:</span><span class="val">[Phone-number]</span></p>
+          <p><span class="label">Received at:</span><span class="val">[_date] [_time]</span></p>
+        </div>
+
+        
+
+        <h3 style="margin:16px 0 8px; font-size:15px; color:#0f172a;">Message Body</h3>
+
+        <div class="message">
+          [your-message]
+        </div>
+
+            <!-- Quick info cards: IP / User Agent / Submission ID (optional) -->
+        <div class="info-grid" role="note" aria-label="technical info">
+            <div class="info-card">
+              <h4>Client IP</h4>
+              <p>[_remote_ip]</p>
+            </div>
+            <div class="info-card">
+              <h4>Device / Browser</h4>
+              <p>[_user_agent]</p>
+            </div>
+            <div class="info-card">
+              <h4>Form source</h4>
+              <p>Page: [your-page-url] <!-- optional; use your form tag or hidden field if you capture page URL --></p>
+            </div>
+          </div>
+
+        <div class="cta" role="group" aria-label="actions">
+          <a class="btn btn-primary" href="mailto:[your-email]?subject=Re:%20Message%20from%20[your-name]" target="_blank" rel="noopener">Reply to client</a>
+        </div>
+
+      </div>
+
+      <!-- Footer -->
+      <div class="foot">
+        <strong>Manha Fashion</strong> — Premium Ladies Collection <br>
+        Kalshi More, Mirpur, Dhaka — +8801540008763 | www.manhafashionbd.com
+      </div>
+    </div>
+  </div>
+</body>
+</html>
